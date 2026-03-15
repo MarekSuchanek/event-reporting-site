@@ -1,6 +1,34 @@
-- name: 
-  image_url: 
-  pid: 
+- name: ABC Secretariat
+  image_url:
+  pid: https://ror.org/04wxnsj81
   expose: true
-  type: 
-  url: 
+  type: consortium
+  url: https://example.org/abc-secretariat
+
+- name: Example Institute of Data Science
+  image_url:
+  pid: https://ror.org/02mhbdp94
+  expose: true
+  type: institute
+  url: https://example.org/eids
+
+- name: Central Bioinformatics Hub
+  image_url:
+  pid: https://ror.org/00hx57361
+  expose: true
+  type: institute
+  url: https://example.org/cbh
+
+- name: Data Platforms Alliance
+  image_url:
+  pid: https://ror.org/01ggx4157
+  expose: true
+  type: consortium
+  url: https://example.org/dpa
+
+- name: Open Policy Network
+  image_url:
+  pid: https://ror.org/04aj4c181
+  expose: true
+  type: consortium
+  url: https://example.org/opn

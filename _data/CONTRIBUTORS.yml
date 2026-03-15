@@ -10,10 +10,50 @@
 #    affiliation: affiliation
 #    image_url: absolute path to image (default image from github)
 
-Example contributor:
-    git: 
-    email: 
-    orcid: 
-    role: 
-    affiliation: 
+Event Coordination Team:
+    git: abc-coordination
+    email: coordination@example.org
+    role: Coordination
+    affiliation: ABC Secretariat
 
+Alice Example:
+    git: alice-example
+    email: alice@example.org
+    orcid: 0000-0001-1111-1111
+    role: Session reporter
+    affiliation: Example Institute of Data Science
+
+Bruno Example:
+    git: bruno-example
+    email: bruno@example.org
+    orcid: 0000-0002-2222-2222
+    role: Session reporter
+    affiliation: Central Bioinformatics Hub
+
+Chen Example:
+    git: chen-example
+    email: chen@example.org
+    orcid: 0000-0003-3333-3333
+    role: Session reporter
+    affiliation: Data Platforms Alliance
+
+Dana Example:
+    git: dana-example
+    email: dana@example.org
+    orcid: 0000-0004-4444-4444
+    role: Session reporter
+    affiliation: Data Platforms Alliance
+
+Erin Example:
+    git: erin-example
+    email: erin@example.org
+    orcid: 0000-0005-5555-5555
+    role: Session reporter
+    affiliation: Open Policy Network
+
+Farid Example:
+    git: farid-example
+    email: farid@example.org
+    orcid: 0000-0006-6666-6666
+    role: Session reporter
+    affiliation: Open Policy Network

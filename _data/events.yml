@@ -1,7 +1,7 @@
-- name: 
-  startDate: 
-  startTime: 
-  endDate: 
-  endTime: 
-  description: 
-  location: 
+- name: ABC Meeting 26
+  startDate: 2026-09-15
+  startTime: "09:00"
+  endDate: 2026-09-17
+  endTime: "17:00"
+  description: Annual ABC community meeting with collaborative web-based session reporting.
+  location: Prague, Czech Republic

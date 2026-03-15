@@ -1,0 +1,106 @@
+- code: S01
+  title: Opening keynote and strategy
+  contributors:
+    - Alice Example
+    - Bruno Example
+  status: Published
+  url: /reports/abc-meeting-26/opening-keynote/
+
+- code: S02
+  title: Data platforms roundtable
+  contributors:
+    - Chen Example
+    - Dana Example
+  status: Published
+  url: /reports/abc-meeting-26/data-platforms-roundtable/
+
+- code: S03
+  title: Policy and sustainability panel
+  contributors:
+    - Erin Example
+    - Farid Example
+  status: Published
+  url: /reports/abc-meeting-26/policy-sustainability-panel/
+
+- code: S04
+  title: FAIR metadata implementation clinic
+  contributors:
+    - Alice Example
+    - Chen Example
+  status: In review
+
+- code: S05
+  title: Training network coordination workshop
+  contributors:
+    - Dana Example
+    - Erin Example
+  status: Drafting
+
+- code: S06
+  title: Infrastructure interoperability update
+  contributors:
+    - Bruno Example
+    - Chen Example
+  status: Drafting
+
+- code: S07
+  title: Community curation models
+  contributors:
+    - Erin Example
+    - Farid Example
+  status: Drafting
+
+- code: S08
+  title: Research software quality practices
+  contributors:
+    - Alice Example
+    - Dana Example
+  status: Drafting
+
+- code: S09
+  title: Cross-project identifier mapping
+  contributors:
+    - Bruno Example
+    - Chen Example
+  status: Drafting
+
+- code: S10
+  title: Service catalog alignment
+  contributors:
+    - Dana Example
+    - Farid Example
+  status: Drafting
+
+- code: S11
+  title: Open metrics and indicators
+  contributors:
+    - Alice Example
+    - Erin Example
+  status: Drafting
+
+- code: S12
+  title: Governance office hours
+  contributors:
+    - Bruno Example
+    - Farid Example
+  status: Planned
+
+- code: S13
+  title: Collaboration tooling showcase
+  contributors:
+    - Chen Example
+    - Dana Example
+  status: Planned
+
+- code: S14
+  title: Data stewardship case studies
+  contributors:
+    - Alice Example
+    - Erin Example
+  status: Planned
+
+- code: S15
+  title: Closing plenary and 2027 roadmap
+  contributors:
+    - Event Coordination Team
+  status: Planned

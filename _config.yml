@@ -1,10 +1,10 @@
-title: Website title
+title: ABC Group
 # This appears in the html browser tab for the site title (seen mostly by search engines, not users)
 
-topnav_title: Website title
+topnav_title: ABC Group
 # Optional: this appears on the top navigation bar next to the main_logo.svg icon
 
-description: "Example of ELIXIR toolkit theme as a remote jekyll theme"
+description: "Group connecting with ABC"
 # Metadata description of the website
 
 remote_theme: ELIXIR-Belgium/elixir-toolkit-theme@6.0.0
@@ -23,7 +23,6 @@ defaults:
     values:
       permalink: /:basename
       layout: "page"
-      sidebar: main
 
 theme_variables: 
   # git_host: GitHub
@@ -55,7 +54,7 @@ theme_variables:
     # bluesky: false
     # linkedin: false
     # fosstodon: false
-  # theme_color: 0d6efd
+  theme_color: '467D2C'
   # fonts:
   #   - url towards a font
 
@@ -73,4 +72,3 @@ plugins:
 #   repository_url: https://github.com/ELIXIR-Belgium/elixir-toolkit-theme
 #   source:
 #     branch: main
-

@@ -1,7 +1,9 @@
 subitems:
-  - title: Home
+  - title: Index
     url: /index
-  - title: Example page
-    url: /example_page
-
-  
+  - title: Reports
+    url: /reports
+  - title: Involvement
+    url: /involvement
+  - title: ABC Meeting 26
+    url: /reports/abc-meeting-26/

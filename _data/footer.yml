@@ -9,16 +9,19 @@ columns:
   - type: links
     width: 3
     children: 
-      - url_text: Home
+      - url_text: Intro
         url: /
+      - url_text: Reports
+        url: /reports
   - type: links
     width: 3
     children: 
-      - url_text: Example page
-        url: /example_page
+      - url_text: Involvement
+        url: /involvement
+      - url_text: ABC Meeting 26
+        url: /reports/abc-meeting-26/
   - type: image
     image_width: 88px
     width: 2
     src: 'assets/img/main_logo.svg'
     alt: Jekyll Bootstrap theme logo
-
